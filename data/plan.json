@@ -9,7 +9,7 @@
   "goalPace": "4′44″/km",
   "startDate": "2026-11-30",
   "totalWeeks": 16,
-  "schedule": "화·수·목·토·일 훈련 / 월·금 휴식"
+  "schedule": "화·수·목·토·일 훈련 · 장거리(LSD)는 토요일 / 월·금 휴식"
  },
  "paceZones": {
   "easy": {
@@ -138,23 +138,23 @@
      "date": "2026-12-05",
      "week": 1,
      "phase": "기반기",
-     "type": "easy",
-     "title": "이지 런 8km",
-     "targetKm": 8.0,
-     "targetPace": "5′30″~5′55″/km",
-     "paceZone": "easy",
-     "detail": "주말 이지 런. 마지막 2km만 살짝 올려 리듬 확인."
-    },
-    {
-     "date": "2026-12-06",
-     "week": 1,
-     "phase": "기반기",
      "type": "long",
      "title": "장거리 런 16km (LSD)",
      "targetKm": 16.0,
      "targetPace": "5′30″~5′55″/km",
      "paceZone": "easy",
      "detail": "5′30″~5′55″. 첫 LSD — 90~100분 지속. 물 500ml 지참, 후반에도 페이스 올리지 않기."
+    },
+    {
+     "date": "2026-12-06",
+     "week": 1,
+     "phase": "기반기",
+     "type": "easy",
+     "title": "이지 런 8km",
+     "targetKm": 8.0,
+     "targetPace": "5′30″~5′55″/km",
+     "paceZone": "easy",
+     "detail": "전날 장거리 후 회복 이지 런. 5′30″~5′55″ 편하게, 마지막 2km만 살짝 올려 리듬 확인."
     }
    ]
   },
@@ -228,23 +228,23 @@
      "date": "2026-12-12",
      "week": 2,
      "phase": "기반기",
-     "type": "easy",
-     "title": "이지 런 9km",
-     "targetKm": 9.0,
-     "targetPace": "5′30″~5′55″/km",
-     "paceZone": "easy",
-     "detail": "5′30″~5′55″. 장거리 하루 전이므로 4회 스트라이드로 다리 깨우기."
-    },
-    {
-     "date": "2026-12-13",
-     "week": 2,
-     "phase": "기반기",
      "type": "long",
      "title": "장거리 런 18km — 후반 4km MLR",
      "targetKm": 18.0,
      "targetPace": "5′30″~5′55″/km",
      "paceZone": "mlr",
      "detail": "기본 5′30″~5′55″, 마지막 4km만 5′15″~5′35″로 올리기."
+    },
+    {
+     "date": "2026-12-13",
+     "week": 2,
+     "phase": "기반기",
+     "type": "easy",
+     "title": "이지 런 9km",
+     "targetKm": 9.0,
+     "targetPace": "5′30″~5′55″/km",
+     "paceZone": "easy",
+     "detail": "전날 장거리 후 가볍게 다리 풀기 + 스트라이드 4회. 5′30″~5′55″."
     }
    ]
   },
@@ -318,23 +318,23 @@
      "date": "2026-12-19",
      "week": 3,
      "phase": "기반기",
-     "type": "easy",
-     "title": "이지 런 10km",
-     "targetKm": 10.0,
-     "targetPace": "5′30″~5′55″/km",
-     "paceZone": "easy",
-     "detail": "5′30″~5′55″, 마지막 2km 살짝 올리기."
-    },
-    {
-     "date": "2026-12-20",
-     "week": 3,
-     "phase": "기반기",
      "type": "long",
      "title": "장거리 런 20km — 후반 5km MP",
      "targetKm": 20.0,
      "targetPace": "5′30″~5′55″ / 후반 MP 4′40″~4′45″",
      "paceZone": "mlr",
      "detail": "기본 5′30″~5′55″, 마지막 5km는 MP 4′40″~4′45″. MP 구간에서 호흡이 급해지면 5′00″로 낮춰도 됨."
+    },
+    {
+     "date": "2026-12-20",
+     "week": 3,
+     "phase": "기반기",
+     "type": "easy",
+     "title": "이지 런 10km",
+     "targetKm": 10.0,
+     "targetPace": "5′30″~5′55″/km",
+     "paceZone": "easy",
+     "detail": "전날 장거리 후 회복 이지 런. 5′30″~5′55″ 편하게 10km."
     }
    ]
   },
@@ -345,7 +345,7 @@
    "phase": "기반기",
    "phaseKey": "base",
    "title": "기반기 마무리 · 출국 전 장거리",
-   "focus": "12/27(일) 도쿄 가족 여행 출국. 장거리(24km)는 하루 앞당겨 12/26(토)에, 출국일은 10km 가벼운 조깅.",
+   "focus": "12/27(일) 도쿄 가족 여행 출국. 장거리(24km)는 토요일 12/26에 마치고, 출국일은 10km 가벼운 조깅.",
    "targetKm": 66.0,
    "sessions": 5,
    "days": [
@@ -413,7 +413,7 @@
      "targetKm": 24.0,
      "targetPace": "5′30″~5′55″ / 후반 MP 4′40″~4′45″",
      "paceZone": "mlr",
-     "detail": "출국 전날로 앞당긴 장거리. 기본 5′30″~5′55″, 후반 8km는 MP 4′40″~4′45″. 끝나고 바로 수분·탄수 보충."
+     "detail": "출국 전날인 토요일 장거리. 기본 5′30″~5′55″, 후반 8km는 MP 4′40″~4′45″. 끝나고 바로 수분·탄수 보충."
     },
     {
      "date": "2026-12-27",
@@ -498,23 +498,23 @@
      "date": "2027-01-02",
      "week": 5,
      "phase": "도쿄 여행 · 회복",
-     "type": "easy",
-     "title": "이지 런 10km + 스트라이드",
-     "targetKm": 10.0,
-     "targetPace": "5′30″~5′55″/km",
-     "paceZone": "easy",
-     "detail": "5′30″~5′55″ 10km, 마지막 4회 × 20초 스트라이드."
-    },
-    {
-     "date": "2027-01-03",
-     "week": 5,
-     "phase": "도쿄 여행 · 회복",
      "type": "long",
      "title": "장거리 런 14km (회복 위주)",
      "targetKm": 14.0,
      "targetPace": "5′30″~5′55″/km",
      "paceZone": "easy",
      "detail": "5′40″~6′00″ 편안하게. 여행 후 첫 주는 볼륨보다 리듬 회복이 목적."
+    },
+    {
+     "date": "2027-01-03",
+     "week": 5,
+     "phase": "도쿄 여행 · 회복",
+     "type": "easy",
+     "title": "이지 런 10km + 스트라이드",
+     "targetKm": 10.0,
+     "targetPace": "5′30″~5′55″/km",
+     "paceZone": "easy",
+     "detail": "전날 장거리 후 다리 풀기. 5′30″~5′55″ 10km, 마지막 4회 × 20초 스트라이드."
     }
    ]
   },
@@ -588,23 +588,23 @@
      "date": "2027-01-09",
      "week": 6,
      "phase": "빌드업기",
-     "type": "easy",
-     "title": "이지 런 8km",
-     "targetKm": 8.0,
-     "targetPace": "5′30″~5′55″/km",
-     "paceZone": "easy",
-     "detail": "5′30″~5′55″, 스트라이드 4회. 내일 장거리 대비."
-    },
-    {
-     "date": "2027-01-10",
-     "week": 6,
-     "phase": "빌드업기",
      "type": "long",
      "title": "장거리 런 25km — 후반 8km MP",
      "targetKm": 25.0,
      "targetPace": "5′30″~5′55″ / 후반 MP 4′40″~4′45″",
      "paceZone": "mlr",
      "detail": "기본 5′30″~5′55″, 마지막 8km MP 4′40″~4′45″. MP 구간 젤 1개 보충 연습."
+    },
+    {
+     "date": "2027-01-10",
+     "week": 6,
+     "phase": "빌드업기",
+     "type": "easy",
+     "title": "이지 런 8km",
+     "targetKm": 8.0,
+     "targetPace": "5′30″~5′55″/km",
+     "paceZone": "easy",
+     "detail": "전날 장거리 후 리듬 유지. 5′30″~5′55″ 8km + 스트라이드 4회."
     }
    ]
   },
@@ -678,23 +678,23 @@
      "date": "2027-01-16",
      "week": 7,
      "phase": "빌드업기",
-     "type": "easy",
-     "title": "이지 런 9km",
-     "targetKm": 9.0,
-     "targetPace": "5′30″~5′55″/km",
-     "paceZone": "easy",
-     "detail": "5′30″~5′55″."
-    },
-    {
-     "date": "2027-01-17",
-     "week": 7,
-     "phase": "빌드업기",
      "type": "long",
      "title": "장거리 런 28km — 후반 10km MP",
      "targetKm": 28.0,
      "targetPace": "5′30″~5′55″ / 후반 MP 4′40″~4′45″",
      "paceZone": "mlr",
      "detail": "기본 5′30″~5′55″, 마지막 10km MP 4′40″~4′45″. 2시간 10분 이상 지속 — 젤 2개."
+    },
+    {
+     "date": "2027-01-17",
+     "week": 7,
+     "phase": "빌드업기",
+     "type": "easy",
+     "title": "이지 런 9km",
+     "targetKm": 9.0,
+     "targetPace": "5′30″~5′55″/km",
+     "paceZone": "easy",
+     "detail": "전날 장거리 후 회복 이지 런. 5′30″~5′55″ 편하게."
     }
    ]
   },
@@ -768,23 +768,23 @@
      "date": "2027-01-23",
      "week": 8,
      "phase": "빌드업기",
-     "type": "easy",
-     "title": "이지 런 10km",
-     "targetKm": 10.0,
-     "targetPace": "5′30″~5′55″/km",
-     "paceZone": "easy",
-     "detail": "5′30″~5′55″, 스트라이드 4회."
-    },
-    {
-     "date": "2027-01-24",
-     "week": 8,
-     "phase": "빌드업기",
      "type": "long",
      "title": "장거리 런 30km — 후반 12km MP",
      "targetKm": 30.0,
      "targetPace": "5′30″~5′55″ / 후반 MP 4′40″~4′45″",
      "paceZone": "mlr",
      "detail": "기본 5′30″~5′55″, 마지막 12km MP 4′40″~4′45″. 레이스 복장·화 테스트."
+    },
+    {
+     "date": "2027-01-24",
+     "week": 8,
+     "phase": "빌드업기",
+     "type": "easy",
+     "title": "이지 런 10km",
+     "targetKm": 10.0,
+     "targetPace": "5′30″~5′55″/km",
+     "paceZone": "easy",
+     "detail": "전날 장거리 후 회복 이지 런. 5′30″~5′55″ 10km + 스트라이드 4회."
     }
    ]
   },
@@ -858,23 +858,23 @@
      "date": "2027-01-30",
      "week": 9,
      "phase": "빌드업기",
-     "type": "easy",
-     "title": "이지 런 8km",
-     "targetKm": 8.0,
-     "targetPace": "5′30″~5′55″/km",
-     "paceZone": "easy",
-     "detail": "5′30″~5′55″, 스트라이드 4회."
-    },
-    {
-     "date": "2027-01-31",
-     "week": 9,
-     "phase": "빌드업기",
      "type": "long",
      "title": "장거리 런 23km (MP 없이)",
      "targetKm": 23.0,
      "targetPace": "5′30″~5′55″/km",
      "paceZone": "easy",
      "detail": "5′30″~5′55″ 편안하게 23km. 후반 페이스 올리지 말고 지속만."
+    },
+    {
+     "date": "2027-01-31",
+     "week": 9,
+     "phase": "빌드업기",
+     "type": "easy",
+     "title": "이지 런 8km",
+     "targetKm": 8.0,
+     "targetPace": "5′30″~5′55″/km",
+     "paceZone": "easy",
+     "detail": "전날 장거리 후 회복 이지 런. 5′30″~5′55″ 8km + 스트라이드 4회."
     }
    ]
   },
@@ -948,23 +948,23 @@
      "date": "2027-02-06",
      "week": 10,
      "phase": "빌드업기",
-     "type": "easy",
-     "title": "이지 런 10km",
-     "targetKm": 10.0,
-     "targetPace": "5′30″~5′55″/km",
-     "paceZone": "easy",
-     "detail": "5′30″~5′55″, 스트라이드 4회."
-    },
-    {
-     "date": "2027-02-07",
-     "week": 10,
-     "phase": "빌드업기",
      "type": "long",
      "title": "장거리 런 31km — 후반 14km MP",
      "targetKm": 31.0,
      "targetPace": "5′30″~5′55″ / 후반 MP 4′40″~4′45″",
      "paceZone": "mlr",
      "detail": "기본 5′30″~5′55″, 마지막 14km MP 4′40″~4′45″. 젤 3개, 이온음료 지참."
+    },
+    {
+     "date": "2027-02-07",
+     "week": 10,
+     "phase": "빌드업기",
+     "type": "easy",
+     "title": "이지 런 10km",
+     "targetKm": 10.0,
+     "targetPace": "5′30″~5′55″/km",
+     "paceZone": "easy",
+     "detail": "전날 장거리 후 회복 이지 런. 5′30″~5′55″ 10km + 스트라이드 4회."
     }
    ]
   },
@@ -1038,23 +1038,23 @@
      "date": "2027-02-13",
      "week": 11,
      "phase": "피크기",
-     "type": "easy",
-     "title": "이지 런 10km",
-     "targetKm": 10.0,
-     "targetPace": "5′30″~5′55″/km",
-     "paceZone": "easy",
-     "detail": "5′30″~5′55″, 스트라이드 4회."
-    },
-    {
-     "date": "2027-02-14",
-     "week": 11,
-     "phase": "피크기",
      "type": "long",
      "title": "장거리 런 33km — 후반 16km MP",
      "targetKm": 33.0,
      "targetPace": "5′30″~5′55″ / 후반 MP 4′40″~4′45″",
      "paceZone": "mlr",
      "detail": "기본 5′30″~5′55″, 마지막 16km MP 4′40″~4′45″. 실제 대회 급수 간격(5km) 연습."
+    },
+    {
+     "date": "2027-02-14",
+     "week": 11,
+     "phase": "피크기",
+     "type": "easy",
+     "title": "이지 런 10km",
+     "targetKm": 10.0,
+     "targetPace": "5′30″~5′55″/km",
+     "paceZone": "easy",
+     "detail": "전날 장거리 후 회복 이지 런. 5′30″~5′55″ 10km + 스트라이드 4회."
     }
    ]
   },
@@ -1128,23 +1128,23 @@
      "date": "2027-02-20",
      "week": 12,
      "phase": "피크기",
-     "type": "easy",
-     "title": "이지 런 11km",
-     "targetKm": 11.0,
-     "targetPace": "5′30″~5′55″/km",
-     "paceZone": "easy",
-     "detail": "5′30″~5′55″, 스트라이드 4회."
-    },
-    {
-     "date": "2027-02-21",
-     "week": 12,
-     "phase": "피크기",
      "type": "long",
      "title": "장거리 런 34km — 후반 18km MP",
      "targetKm": 34.0,
      "targetPace": "5′30″~5′55″ / 후반 MP 4′40″~4′45″",
      "paceZone": "mlr",
      "detail": "기본 5′30″~5′55″, 마지막 18km MP 4′40″~4′45″. 대회 복장·화·젤 전부 그대로 테스트. 완주 후 다리 상태 기록."
+    },
+    {
+     "date": "2027-02-21",
+     "week": 12,
+     "phase": "피크기",
+     "type": "easy",
+     "title": "이지 런 11km",
+     "targetKm": 11.0,
+     "targetPace": "5′30″~5′55″/km",
+     "paceZone": "easy",
+     "detail": "전날 장거리 후 회복 이지 런. 5′30″~5′55″ 11km + 스트라이드 4회."
     }
    ]
   },
@@ -1218,23 +1218,23 @@
      "date": "2027-02-27",
      "week": 13,
      "phase": "피크기",
-     "type": "easy",
-     "title": "이지 런 10km",
-     "targetKm": 10.0,
-     "targetPace": "5′30″~5′55″/km",
-     "paceZone": "easy",
-     "detail": "5′30″~5′55″, 스트라이드 4회."
-    },
-    {
-     "date": "2027-02-28",
-     "week": 13,
-     "phase": "피크기",
      "type": "long",
      "title": "장거리 런 23km — 후반 10km MP",
      "targetKm": 23.0,
      "targetPace": "5′30″~5′55″ / 후반 MP 4′40″~4′45″",
      "paceZone": "mlr",
      "detail": "기본 5′30″~5′55″, 마지막 10km MP. 피크의 마지막 긴 세션."
+    },
+    {
+     "date": "2027-02-28",
+     "week": 13,
+     "phase": "피크기",
+     "type": "easy",
+     "title": "이지 런 10km",
+     "targetKm": 10.0,
+     "targetPace": "5′30″~5′55″/km",
+     "paceZone": "easy",
+     "detail": "전날 장거리 후 회복 이지 런. 5′30″~5′55″ 10km + 스트라이드 4회."
     }
    ]
   },
@@ -1308,23 +1308,23 @@
      "date": "2027-03-06",
      "week": 14,
      "phase": "테이퍼링",
-     "type": "easy",
-     "title": "이지 런 8km",
-     "targetKm": 8.0,
-     "targetPace": "5′30″~5′55″/km",
-     "paceZone": "easy",
-     "detail": "5′30″~5′55″, 스트라이드 4회."
-    },
-    {
-     "date": "2027-03-07",
-     "week": 14,
-     "phase": "테이퍼링",
      "type": "long",
      "title": "장거리 런 18km — 후반 8km MP",
      "targetKm": 18.0,
      "targetPace": "5′30″~5′55″ / 후반 MP 4′40″~4′45″",
      "paceZone": "mlr",
      "detail": "기본 5′30″~5′55″, 마지막 8km MP. 대회 3주 전 마지막 18km."
+    },
+    {
+     "date": "2027-03-07",
+     "week": 14,
+     "phase": "테이퍼링",
+     "type": "easy",
+     "title": "이지 런 8km",
+     "targetKm": 8.0,
+     "targetPace": "5′30″~5′55″/km",
+     "paceZone": "easy",
+     "detail": "전날 장거리 후 회복 이지 런. 5′30″~5′55″ 8km + 스트라이드 4회."
     }
    ]
   },
@@ -1398,23 +1398,23 @@
      "date": "2027-03-13",
      "week": 15,
      "phase": "테이퍼링",
-     "type": "easy",
-     "title": "이지 런 5km + 스트라이드",
-     "targetKm": 5.0,
-     "targetPace": "5′30″~5′55″/km",
-     "paceZone": "easy",
-     "detail": "5′30″~5′55″ 5km, 마지막 4회 × 20초 스트라이드."
-    },
-    {
-     "date": "2027-03-14",
-     "week": 15,
-     "phase": "테이퍼링",
      "type": "long",
      "title": "장거리 런 16km — 후반 6km MP",
      "targetKm": 16.0,
      "targetPace": "5′30″~5′55″ / 후반 MP 4′40″~4′45″",
      "paceZone": "mlr",
      "detail": "기본 5′30″~5′55″, 마지막 6km MP. 대회 2주 전 마지막 긴 세션."
+    },
+    {
+     "date": "2027-03-14",
+     "week": 15,
+     "phase": "테이퍼링",
+     "type": "easy",
+     "title": "이지 런 5km + 스트라이드",
+     "targetKm": 5.0,
+     "targetPace": "5′30″~5′55″/km",
+     "paceZone": "easy",
+     "detail": "전날 장거리 후 다리 풀기. 5′30″~5′55″ 5km, 마지막 4회 × 20초 스트라이드."
     }
    ]
   },
